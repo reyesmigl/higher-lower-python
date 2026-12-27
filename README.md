@@ -1,21 +1,30 @@
-# Higher Lower Game
+# Python Higher Lower
 
-A command-line Higher Lower game built in Python as Day 14 of the 100 Days of Python bootcamp.
+A command-line Higher Lower game written in Python as part of Day 14 of Angela Yu's 100 Days of Code Python Bootcamp.
 
-## How to play
+## Features
 
-The game shows two accounts. Type `A` or `B` to guess which one has more Instagram followers. Keep guessing correctly to build your streak.
+- Random account matchups
+- Guess which account has more followers
+- Streak tracking
+- Keeps the higher-follower account for the next round
 
-## Run the game
+## How to Run
 
-Make sure Python 3 is installed, then run:
+Requires Python 3. No external libraries are needed.
 
 ```bash
 python3 main.py
 ```
 
-The game uses the account data and ASCII art provided with the course project.
+## Concepts Practiced
 
-## Credit
+- Python functions and return values
+- Lists and dictionaries
+- Random selection
+- Conditional statements and loops
+- Game logic and control flow
 
-Learning project based on the 100 Days of Python bootcamp by Dr. Angela Yu and the App Brewery.
+## Acknowledgments
+
+Inspired by the Higher Lower project from Angela Yu's 100 Days of Code Python Bootcamp. Built as a learning project to practice Python fundamentals.
